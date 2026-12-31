@@ -1,0 +1,7 @@
+{
+  "name": "daily-ds-fullstack-practice",
+  "version": "1.0.0",
+  "description": "Daily Data Science (Python 3.12) & Full-Stack Engineering (TypeScript) practice solutions",
+  "type": "module",
+  "private": true
+}
